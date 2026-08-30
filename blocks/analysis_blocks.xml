@@ -1,0 +1,150 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <!-- ANALYSIS BLOCKS - Indikator Teknikal -->
+
+  <!-- Block: Get RSI Value -->
+  <block type="get_rsi">
+    <message name="MESSAGE0">Dapatkan RSI (periode %1)</message>
+    <value name="PERIOD">
+      <field name="NUM">14</field>
+    </value>
+    <tooltip>Dapatkan nilai Relative Strength Index</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get MACD Values -->
+  <block type="get_macd">
+    <message name="MESSAGE0">Dapatkan MACD (fast %1, slow %2, signal %3)</message>
+    <value name="FAST">
+      <field name="NUM">12</field>
+    </value>
+    <value name="SLOW">
+      <field name="NUM">26</field>
+    </value>
+    <value name="SIGNAL">
+      <field name="NUM">9</field>
+    </value>
+    <tooltip>Dapatkan nilai MACD dan signal line</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Moving Average -->
+  <block type="get_moving_average">
+    <message name="MESSAGE0">Dapatkan MA %1 (periode %2)</message>
+    <field name="TYPE">SMA</field>
+    <value name="PERIOD">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Dapatkan nilai moving average (SMA, EMA, WMA)</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Bollinger Bands -->
+  <block type="get_bollinger_bands">
+    <message name="MESSAGE0">Dapatkan Bollinger Bands (periode %1, std %2)</message>
+    <value name="PERIOD">
+      <field name="NUM">20</field>
+    </value>
+    <value name="STDDEV">
+      <field name="NUM">2</field>
+    </value>
+    <tooltip>Dapatkan upper, middle, lower band</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Stochastic -->
+  <block type="get_stochastic">
+    <message name="MESSAGE0">Dapatkan Stochastic (K %1, D %2, smooth %3)</message>
+    <value name="K">
+      <field name="NUM">14</field>
+    </value>
+    <value name="D">
+      <field name="NUM">3</field>
+    </value>
+    <value name="SMOOTH">
+      <field name="NUM">3</field>
+    </value>
+    <tooltip>Dapatkan nilai Stochastic K dan D</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get ATR (Average True Range) -->
+  <block type="get_atr">
+    <message name="MESSAGE0">Dapatkan ATR (periode %1)</message>
+    <value name="PERIOD">
+      <field name="NUM">14</field>
+    </value>
+    <tooltip>Dapatkan Average True Range untuk volatilitas</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Current Price -->
+  <block type="get_current_price">
+    <message name="MESSAGE0">Dapatkan Harga Saat Ini</message>
+    <tooltip>Dapatkan harga close candle terakhir</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Highest Price -->
+  <block type="get_highest_price">
+    <message name="MESSAGE0">Dapatkan Harga Tertinggi (last %1 candle)</message>
+    <value name="CANDLES">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Dapatkan harga tertinggi dalam N candle terakhir</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Lowest Price -->
+  <block type="get_lowest_price">
+    <message name="MESSAGE0">Dapatkan Harga Terendah (last %1 candle)</message>
+    <value name="CANDLES">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Dapatkan harga terendah dalam N candle terakhir</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Support Resistance -->
+  <block type="get_support_resistance">
+    <message name="MESSAGE0">Dapatkan Support %1 dan Resistance %2</message>
+    <value name="SUPPORT">
+      <field name="NUM">20</field>
+    </value>
+    <value name="RESISTANCE">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Hitung level support dan resistance otomatis</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Trend Strength -->
+  <block type="get_trend_strength">
+    <message name="MESSAGE0">Dapatkan Kekuatan Trend (periode %1)</message>
+    <value name="PERIOD">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Hitung kekuatan trend saat ini (0-100)</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Volatility -->
+  <block type="get_volatility">
+    <message name="MESSAGE0">Dapatkan Volatilitas (periode %1)</message>
+    <value name="PERIOD">
+      <field name="NUM">20</field>
+    </value>
+    <tooltip>Hitung level volatilitas pasar</tooltip>
+    <colour>260</colour>
+  </block>
+
+  <!-- Block: Get Momentum -->
+  <block type="get_momentum">
+    <message name="MESSAGE0">Dapatkan Momentum (periode %1)</message>
+    <value name="PERIOD">
+      <field name="NUM">10</field>
+    </value>
+    <tooltip>Dapatkan nilai momentum perubahan harga</tooltip>
+    <colour>260</colour>
+  </block>
+
+</xml>
