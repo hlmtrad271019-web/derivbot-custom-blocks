@@ -1,0 +1,119 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <!-- ACTION BLOCKS - Eksekusi Trading -->
+
+  <!-- Block: Buy Call -->
+  <block type="buy_call">
+    <message name="MESSAGE0">BELI CALL (Harga Naik)</message>
+    <tooltip>Prediksi harga akan naik - buka posisi CALL</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Buy Put -->
+  <block type="buy_put">
+    <message name="MESSAGE0">BELI PUT (Harga Turun)</message>
+    <tooltip>Prediksi harga akan turun - buka posisi PUT</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Close Trade -->
+  <block type="close_trade">
+    <message name="MESSAGE0">TUTUP TRADE SAAT INI</message>
+    <tooltip>Tutup posisi trading yang sedang berjalan</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Exit All Trades -->
+  <block type="exit_all">
+    <message name="MESSAGE0">TUTUP SEMUA TRADE</message>
+    <tooltip>Tutup semua posisi trading yang terbuka</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Buy with Custom Stake -->
+  <block type="buy_with_stake">
+    <message name="MESSAGE0">BELI %1 dengan Stake %2 USD</message>
+    <field name="DIRECTION">CALL</field>
+    <value name="AMOUNT">
+      <field name="NUM">10</field>
+    </value>
+    <tooltip>Buka trade dengan jumlah stake custom</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Buy with Duration -->
+  <block type="buy_with_duration">
+    <message name="MESSAGE0">BELI %1 Durasi %2 %3</message>
+    <field name="DIRECTION">CALL</field>
+    <value name="TIME">
+      <field name="NUM">5</field>
+    </value>
+    <field name="UNIT">minute</field>
+    <tooltip>Buka trade dengan durasi custom</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Sell Position -->
+  <block type="sell_position">
+    <message name="MESSAGE0">JUAL POSISI SEKARANG</message>
+    <tooltip>Jual posisi saat ini sebelum waktu berakhir</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Set Stop Loss on Trade -->
+  <block type="set_stop_loss_trade">
+    <message name="MESSAGE0">SET STOP LOSS %1 USD pada Trade</message>
+    <value name="AMOUNT">
+      <field name="NUM">50</field>
+    </value>
+    <tooltip>Atur stop loss untuk trade yang sedang berjalan</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Set Take Profit on Trade -->
+  <block type="set_take_profit_trade">
+    <message name="MESSAGE0">SET TAKE PROFIT %1 USD pada Trade</message>
+    <value name="AMOUNT">
+      <field name="NUM">100</field>
+    </value>
+    <tooltip>Atur take profit untuk trade yang sedang berjalan</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Stop Bot -->
+  <block type="stop_bot">
+    <message name="MESSAGE0">STOP BOT</message>
+    <tooltip>Hentikan eksekusi bot trading</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Pause Bot -->
+  <block type="pause_bot">
+    <message name="MESSAGE0">PAUSE BOT SELAMA %1 DETIK</message>
+    <value name="SECONDS">
+      <field name="NUM">30</field>
+    </value>
+    <tooltip>Pause bot untuk waktu tertentu</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Log Message -->
+  <block type="log_message">
+    <message name="MESSAGE0">CATAT PESAN: %1</message>
+    <value name="TEXT">
+      <field name="TEXT">Trade dibuka</field>
+    </value>
+    <tooltip>Catat pesan ke log untuk debugging</tooltip>
+    <colour>290</colour>
+  </block>
+
+  <!-- Block: Send Alert -->
+  <block type="send_alert">
+    <message name="MESSAGE0">KIRIM ALERT: %1</message>
+    <value name="MESSAGE">
+      <field name="TEXT">Trade signal terdeteksi</field>
+    </value>
+    <tooltip>Kirim notifikasi/alert (email, sms, telegram)</tooltip>
+    <colour>290</colour>
+  </block>
+
+</xml>
