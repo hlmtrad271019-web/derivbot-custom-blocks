@@ -1,0 +1,85 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <!-- INPUT BLOCKS - Parameter dan Setting -->
+  
+  <!-- Block: Set Trading Pair -->
+  <block type="set_trading_pair">
+    <message name="MESSAGE0">Pilih Pair: %1</message>
+    <field name="PAIR">EURUSD</field>
+    <tooltip>Pilih pasangan mata uang untuk trading</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Trade Duration -->
+  <block type="set_trade_duration">
+    <message name="MESSAGE0">Durasi Trade: %1 %2</message>
+    <field name="DURATION">5</field>
+    <field name="UNIT">minute</field>
+    <tooltip>Set durasi waktu untuk setiap trade</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Stake Amount -->
+  <block type="set_stake_amount">
+    <message name="MESSAGE0">Jumlah Stake: %1 USD</message>
+    <field name="AMOUNT">10</field>
+    <tooltip>Set jumlah uang untuk setiap trade</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Stop Loss Percentage -->
+  <block type="set_stop_loss">
+    <message name="MESSAGE0">Stop Loss: %1 %</message>
+    <field name="PERCENTAGE">5</field>
+    <tooltip>Set persentase stop loss dari total modal</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Take Profit Percentage -->
+  <block type="set_take_profit">
+    <message name="MESSAGE0">Take Profit: %1 %</message>
+    <field name="PERCENTAGE">10</field>
+    <tooltip>Set persentase take profit dari total modal</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Trading Hours -->
+  <block type="set_trading_hours">
+    <message name="MESSAGE0">Jam Trading Dari %1 Sampai %2</message>
+    <field name="START_HOUR">08:00</field>
+    <field name="END_HOUR">17:00</field>
+    <tooltip>Set jam operasional trading</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Max Consecutive Losses -->
+  <block type="set_max_losses">
+    <message name="MESSAGE0">Max Kerugian Berturut-turut: %1</message>
+    <field name="LOSSES">3</field>
+    <tooltip>Stop trading jika mencapai kerugian berturut-turut</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Daily Loss Limit -->
+  <block type="set_daily_loss_limit">
+    <message name="MESSAGE0">Batas Rugi Harian: %1 USD</message>
+    <field name="LIMIT">100</field>
+    <tooltip>Henti trading jika kerugian harian mencapai limit</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Get Current Balance -->
+  <block type="get_current_balance">
+    <message name="MESSAGE0">Dapatkan Saldo Saat Ini</message>
+    <tooltip>Ambil nilai saldo akun terkini</tooltip>
+    <colour>65</colour>
+  </block>
+
+  <!-- Block: Set Candle Type -->
+  <block type="set_candle_type">
+    <message name="MESSAGE0">Tipe Candle: %1</message>
+    <field name="TYPE">1m</field>
+    <tooltip>Pilih timeframe candle (1m, 5m, 15m, 1h, dll)</tooltip>
+    <colour>65</colour>
+  </block>
+
+</xml>
