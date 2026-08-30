@@ -1,0 +1,151 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <!-- UTILITY BLOCKS - Helper Functions -->
+
+  <!-- Block: Calculate Risk Reward Ratio -->
+  <block type="calc_risk_reward">
+    <message name="MESSAGE0">Hitung Risk/Reward: Entry %1, SL %2, TP %3</message>
+    <value name="ENTRY">
+      <field name="NUM">1.1000</field>
+    </value>
+    <value name="STOP_LOSS">
+      <field name="NUM">1.0950</field>
+    </value>
+    <value name="TAKE_PROFIT">
+      <field name="NUM">1.1100</field>
+    </value>
+    <tooltip>Hitung rasio risk/reward dari trade setup</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Calculate Position Size -->
+  <block type="calc_position_size">
+    <message name="MESSAGE0">Hitung Ukuran Posisi: Capital %1, Risk %2%, Entry %3, SL %4</message>
+    <value name="CAPITAL">
+      <field name="NUM">1000</field>
+    </value>
+    <value name="RISK">
+      <field name="NUM">2</field>
+    </value>
+    <value name="ENTRY">
+      <field name="NUM">1.1000</field>
+    </value>
+    <value name="STOP_LOSS">
+      <field name="NUM">1.0950</field>
+    </value>
+    <tooltip>Hitung ukuran posisi berdasarkan money management</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Calculate Pips Distance -->
+  <block type="calc_pips_distance">
+    <message name="MESSAGE0">Hitung Jarak Pips: Dari %1 Ke %2</message>
+    <value name="FROM">
+      <field name="NUM">1.1000</field>
+    </value>
+    <value name="TO">
+      <field name="NUM">1.1050</field>
+    </value>
+    <tooltip>Hitung jarak dalam pips antara dua harga</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Get Candle Statistics -->
+  <block type="get_candle_stats">
+    <message name="MESSAGE0">Dapatkan Statistik Candle (last %1 candles)</message>
+    <value name="COUNT">
+      <field name="NUM">10</field>
+    </value>
+    <tooltip>Dapatkan avg, min, max, std dev dari candles</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Count Consecutive Wins/Losses -->
+  <block type="count_consecutive">
+    <message name="MESSAGE0">Hitung Kesuksesan/Kegagalan Berturut-turut</message>
+    <tooltip>Hitung total consecutive wins atau losses</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Get Win Rate Percentage -->
+  <block type="get_win_rate">
+    <message name="MESSAGE0">Dapatkan Win Rate %</message>
+    <tooltip>Hitung persentase win rate dari semua trades</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Get Profit/Loss Summary -->
+  <block type="get_pl_summary">
+    <message name="MESSAGE0">Dapatkan Ringkasan P&L</message>
+    <tooltip>Dapatkan total profit, loss, dan balance</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Get Trade History -->
+  <block type="get_trade_history">
+    <message name="MESSAGE0">Dapatkan Riwayat Trade (last %1 trades)</message>
+    <value name="COUNT">
+      <field name="NUM">10</field>
+    </value>
+    <tooltip>Dapatkan detail riwayat trade terakhir</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Compare Two Values -->
+  <block type="compare_values">
+    <message name="MESSAGE0">%1 %2 %3</message>
+    <value name="VALUE1">
+      <field name="NUM">0</field>
+    </value>
+    <field name="OPERATOR">=</field>
+    <value name="VALUE2">
+      <field name="NUM">0</field>
+    </value>
+    <tooltip>Bandingkan dua nilai (=, !=, <, >, <=, >=)</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Wait for Candle Close -->
+  <block type="wait_candle_close">
+    <message name="MESSAGE0">TUNGGU CANDLE TUTUP</message>
+    <tooltip>Pause sampai candle berikutnya dibentuk</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Wait for Time -->
+  <block type="wait_time">
+    <message name="MESSAGE0">TUNGGU %1 DETIK</message>
+    <value name="SECONDS">
+      <field name="NUM">60</field>
+    </value>
+    <tooltip>Pause bot untuk waktu tertentu</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: Math Operation -->
+  <block type="math_operation">
+    <message name="MESSAGE0">%1 %2 %3</message>
+    <value name="A">
+      <field name="NUM">0</field>
+    </value>
+    <field name="OP">+</field>
+    <value name="B">
+      <field name="NUM">0</field>
+    </value>
+    <tooltip>Operasi matematika (+, -, *, /, %, ^)</tooltip>
+    <colour>230</colour>
+  </block>
+
+  <!-- Block: String Concatenate -->
+  <block type="string_concat">
+    <message name="MESSAGE0">GABUNG TEXT: %1 %2 %3</message>
+    <value name="TEXT1">
+      <field name="TEXT">Text1</field>
+    </value>
+    <value name="TEXT2">
+      <field name="TEXT">Text2</field>
+    </value>
+    <tooltip>Gabungkan beberapa text menjadi satu</tooltip>
+    <colour>230</colour>
+  </block>
+
+</xml>
