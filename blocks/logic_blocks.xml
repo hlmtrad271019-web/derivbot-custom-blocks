@@ -1,0 +1,146 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <!-- LOGIC BLOCKS - Kondisi dan Analisis -->
+
+  <!-- Block: If Price Above Level -->
+  <block type="if_price_above">
+    <message name="MESSAGE0">Jika Harga > %1</message>
+    <value name="LEVEL">
+      <field name="NUM">1.05</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Eksekusi jika harga saat ini di atas level yang ditentukan</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Price Below Level -->
+  <block type="if_price_below">
+    <message name="MESSAGE0">Jika Harga < %1</message>
+    <value name="LEVEL">
+      <field name="NUM">1.05</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Eksekusi jika harga saat ini di bawah level yang ditentukan</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Price Between Range -->
+  <block type="if_price_between">
+    <message name="MESSAGE0">Jika Harga antara %1 dan %2</message>
+    <value name="MIN">
+      <field name="NUM">1.00</field>
+    </value>
+    <value name="MAX">
+      <field name="NUM">1.10</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Eksekusi jika harga dalam range tertentu</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Candle Pattern -->
+  <block type="if_candle_pattern">
+    <message name="MESSAGE0">Jika Pattern %1 Terdeteksi</message>
+    <field name="PATTERN">hammer</field>
+    <statement name="DO">
+    </statement>
+    <tooltip>Deteksi pola candle (hammer, engulfing, doji, dll)</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Trend Direction -->
+  <block type="if_trend_direction">
+    <message name="MESSAGE0">Jika Trend %1</message>
+    <field name="DIRECTION">UP</field>
+    <statement name="DO">
+    </statement>
+    <tooltip>Cek arah trend (UP, DOWN, SIDEWAYS)</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If RSI Condition -->
+  <block type="if_rsi_condition">
+    <message name="MESSAGE0">Jika RSI %1 %2</message>
+    <field name="OPERATOR">></field>
+    <value name="VALUE">
+      <field name="NUM">70</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Kondisi berdasarkan nilai RSI (oversold/overbought)</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If MACD Signal -->
+  <block type="if_macd_signal">
+    <message name="MESSAGE0">Jika MACD %1 Signal Line</message>
+    <field name="CONDITION">crosses above</field>
+    <statement name="DO">
+    </statement>
+    <tooltip>Deteksi MACD crossover signals</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Moving Average Condition -->
+  <block type="if_ma_condition">
+    <message name="MESSAGE0">Jika Harga %1 MA %2</message>
+    <field name="OPERATOR">above</field>
+    <value name="PERIOD">
+      <field name="NUM">20</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Kondisi harga terhadap moving average</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Bollinger Band Condition -->
+  <block type="if_bollinger_band">
+    <message name="MESSAGE0">Jika Harga %1 Bollinger Band</message>
+    <field name="POSITION">upper band</field>
+    <statement name="DO">
+    </statement>
+    <tooltip>Deteksi posisi harga di Bollinger Bands</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Volatility Level -->
+  <block type="if_volatility">
+    <message name="MESSAGE0">Jika Volatilitas %1 %2</message>
+    <field name="OPERATOR">></field>
+    <value name="LEVEL">
+      <field name="NUM">2</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Filter berdasarkan level volatilitas</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Time Window -->
+  <block type="if_time_window">
+    <message name="MESSAGE0">Jika Waktu antara %1 dan %2</message>
+    <field name="START">08:00</field>
+    <field name="END">17:00</field>
+    <statement name="DO">
+    </statement>
+    <tooltip>Eksekusi hanya dalam jam trading tertentu</tooltip>
+    <colour>210</colour>
+  </block>
+
+  <!-- Block: If Win Rate Condition -->
+  <block type="if_win_rate">
+    <message name="MESSAGE0">Jika Win Rate %1 %2</message>
+    <field name="OPERATOR">></field>
+    <value name="PERCENTAGE">
+      <field name="NUM">50</field>
+    </value>
+    <statement name="DO">
+    </statement>
+    <tooltip>Kondisi berdasarkan win rate trading</tooltip>
+    <colour>210</colour>
+  </block>
+
+</xml>
