@@ -85,7 +85,7 @@ Blok utility dan helper:
 ## 📁 Struktur File
 
 ```
-derivbot-custom-blocks/
+deribot-custom-blocks/
 ├── blocks/
 │   ├── input_blocks.xml          # Parameter & Setting
 │   ├── logic_blocks.xml          # Kondisi & Keputusan
