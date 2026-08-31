@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="bot_tradeOptions" id="1" x="50" y="50">
+    <mutation contractType="CALL"></mutation>
+    <field name="CONTRACTTYPE">CALL</field>
+    <value name="AMOUNT">
+      <block type="math_number" id="2">
+        <field name="NUM">10</field>
+      </block>
+    </value>
+    <value name="CURRENCY">
+      <block type="text" id="3">
+        <field name="TEXT">USD</field>
+      </block>
+    </value>
+    <value name="SYMBOL">
+      <block type="text" id="4">
+        <field name="TEXT">frxEURUSD</field>
+      </block>
+    </value>
+    <value name="DURATION">
+      <block type="math_number" id="5">
+        <field name="NUM">5</field>
+      </block>
+    </value>
+    <value name="DURATIONTYPE">
+      <block type="text" id="6">
+        <field name="TEXT">m</field>
+      </block>
+    </value>
+  </block>
+</xml>
