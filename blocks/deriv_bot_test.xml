@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <block type="bot_text">
+    <field name="TEXT">Set Trading Pair: EURUSD</field>
+  </block>
+</xml>
